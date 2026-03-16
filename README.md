@@ -27,20 +27,6 @@ An interactive, animated animal cell simulation built with **Pygame**. Explore o
 - Python 3.x
 - Pygame
 
-Install Pygame with:
-
-```bash
-pip install pygame
-```
-
----
-
-## How to Run
-
-```bash
-python cell_simulator.py
-```
-
 ---
 
 ## Controls
@@ -67,15 +53,6 @@ Press **R** to reset after division completes.
 
 ---
 
-## Project Structure
-
-```
-cell_simulator.py   # Main simulation file (single script)
-README.md
-```
-
----
-
 ## Organelles Included
 
 | Organelle | Key Function |
@@ -90,8 +67,3 @@ README.md
 | Centrosome | Organizes mitotic spindle during cell division |
 | Vacuole | Temporary storage of water, nutrients, or waste |
 
----
-
-## License
-
-This project is open for educational use.
